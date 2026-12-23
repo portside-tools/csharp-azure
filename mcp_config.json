@@ -3,7 +3,7 @@
     "csharp-azure-tools": {
       "command": "node",
       "args": [
-        "C:/Users/Binongo/.gemini/config/plugins/csharp-azure/server/index.mjs"
+        "server/index.mjs"
       ]
     }
   }
