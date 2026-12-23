@@ -1,9 +1,6 @@
 ---
 name: csharp-azure-workflow
-description: >-
-  End-to-end C# / .NET & Azure development workflow using the csharp-azure-tools
-  MCP server: zero-leak appsettings/local.settings audits, dotnet build/test/format
-  gates, csproj version drift checks, EF Core migrations, and Azurite/Azure CLI workflows.
+description: C#/.NET & Azure workflows: config audit, dotnet gate, csproj versions, EF Core, Azurite.
 ---
 
 # C# / .NET & Azure Workflow
