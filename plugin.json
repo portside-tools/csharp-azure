@@ -1,0 +1,12 @@
+{
+  "name": "csharp-azure",
+  "displayName": "C# & Azure DevKit",
+  "version": "0.1.0",
+  "description": "Internal C#/.NET & Azure toolkit: zero-leak config/secrets audit, dotnet build/test/format gate, csproj version drift check, EF Core & Azurite readiness, plus C#/Azure rules and workflows.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my C# project config and secrets for drift without leaking values",
+    "Run the dotnet build, test, and format verification gate",
+    "Check EF Core migrations, csproj versions, and local Azure tool readiness"
+  ]
+}
